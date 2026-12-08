@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mamunnur Rashid 👋
 
-<!--
-**mamunsarker1/mamunsarker1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Founder — Photo Lab Retouching
 
-Here are some ideas to get you started:
+### ✨ About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm the founder of **Photo Lab Retouching**, a professional photo retouching & image editing studio. With **5 years of experience** and a dedicated team of **10 designers**, we help Amazon, Shopify & eBay sellers and photographers worldwide present their products at their best — clean, consistent, and conversion-ready images, delivered fast.
+
+### 🛠️ Services
+
+- ✂️ **Background Removal**
+- ✏️ **Clipping Path**
+- 👕 **Ghost Mannequin**
+- 💄 **Photo Retouching**
+- 🎨 **Color Correction**
+- 🖼️ **Image Masking**
+- 🔗 **Neck Joint**
+- 💎 **Jewelry Retouching**
+- 🛒 **Product Photo Editing** for Amazon / Shopify / eBay sellers
+
+> 💰 Starting from **$0.29/image** · 🎁 **2 free trial edits** · ⚡ **24-hour delivery**
+
+### 🌐 Website
+
+https://photolabretouching.page.gd
+
+### 💬 Office Messenger Demo (live)
+
+https://mamunsarker1.github.io/skillgraphics-messenger-demo/
+
+### 📫 Contact
+
+- 💬 WhatsApp: +880 1650-044042
+- ✉️ Email: photolab.retouching@gmail.com
+- 🌐 Website: https://photolabretouching.page.gd
