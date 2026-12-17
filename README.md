@@ -2,6 +2,10 @@
 
 ## Founder — Photo Lab Retouching
 
+## 🌐 Visit My New Website 👉 [Photo Lab Website](https://mamunsarker1.github.io/background-removal-service/photo-lab-website/index.html)
+
+> **👆 Click above to see my services, prices, before/after samples & order — starting from $0.29/image**
+
 ### ✨ About Me
 
 I'm the founder of **Photo Lab Retouching**, a professional photo retouching & image editing studio. With **5 years of experience** and a dedicated team of **10 designers**, we help Amazon, Shopify & eBay sellers and photographers worldwide present their products at their best — clean, consistent, and conversion-ready images, delivered fast.
