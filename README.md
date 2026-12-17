@@ -22,7 +22,9 @@ I'm the founder of **Photo Lab Retouching**, a professional photo retouching & i
 
 ### 🌐 Website
 
-https://photolabretouching.page.gd
+**Photo Lab Website (new):** https://mamunsarker1.github.io/background-removal-service/photo-lab-website/index.html
+
+Old website: https://photolabretouching.page.gd
 
 ### 💬 Office Messenger Demo (live)
 
@@ -32,4 +34,4 @@ https://mamunsarker1.github.io/skillgraphics-messenger-demo/
 
 - 💬 WhatsApp: +880 1650-044042
 - ✉️ Email: photolab.retouching@gmail.com
-- 🌐 Website: https://photolabretouching.page.gd
+- 🌐 Website: https://mamunsarker1.github.io/background-removal-service/photo-lab-website/index.html
